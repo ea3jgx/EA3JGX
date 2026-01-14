@@ -1,16 +1,74 @@
-## Hi there 👋
+# EA3JGX · Radioafición y Experimentación RF
 
-<!--
-**ea3jgx/EA3JGX** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Bienvenido a mi espacio personal en GitHub.  
+Aquí documento **aprendizaje, pruebas y proyectos reales** relacionados con la **radioafición**, con especial interés en **HF**, **DMR**, **VHF** y **UHF**.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👤 Sobre mí
+
+- Indicativo: **EA3JGX**
+- QTH: **España (EA3)**
+- Perfil: radioaficionado en fase **activa de aprendizaje**, metódico y orientado a pruebas controladas
+- Enfoque: entender **cómo y por qué** funcionan las cosas, no solo que funcionen
+
+---
+
+## 📡 Áreas de interés
+
+### HF
+- Modos digitales: **FT8**, **WSPR**, **JS8Call**
+- Recepción y análisis de señales
+- Experimentación con antenas y propagación
+- Uso de **RTL-SDR** como herramienta de apoyo
+
+### DMR · VHF · UHF
+- BrandMeister
+- Talkgroups EA y DX
+- Hotspots (Pi-Star / DVMEGA)
+- Codeplugs documentados y depurados
+- Uso intensivo de **AnyTone AT-D878UV II Plus**
+
+---
+
+## 🧪 Filosofía de trabajo
+
+- Paso a paso, sin atajos
+- Documentación clara y reproducible
+- Pruebas aisladas (una variable cada vez)
+- Nada de “copiar y pegar sin entender”
+
+Si algo falla, se analiza.  
+Si algo funciona, se documenta.
+
+---
+
+## 📂 Qué encontrarás en este repositorio
+
+- Apuntes técnicos en Markdown
+- Configuraciones comentadas (CPS, hotspots, software)
+- Esquemas mentales y resúmenes operativos
+- Pruebas reales con resultados anotados
+- Material pensado para **volver dentro de un año y entenderlo**
+
+---
+
+## 🛠️ Herramientas habituales
+
+- AnyTone AT-D878UV II Plus  
+- RTL-SDR v4  
+- Software digital en Linux / macOS / Windows  
+- Obsidian para documentación técnica  
+- Git como histórico de evolución (no como escaparate)
+
+---
+
+## 📌 Nota final
+
+Este repositorio **no es un manual oficial** ni pretende enseñar desde cero.  
+Es un **cuaderno técnico vivo**, honesto y sin postureo.
+
+Si te resulta útil, perfecto.  
+Si no, también.
+
+73.
