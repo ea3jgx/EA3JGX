@@ -9,7 +9,7 @@ Aquí documento **aprendizaje, pruebas y proyectos reales** relacionados con la 
 
 - Indicativo: **EA3JGX**
 - QTH: **España (EA3)**
-- Perfil: radioaficionado en fase **activa de aprendizaje**, metódico y orientado a pruebas controladas
+- Perfil: radioaficionado en aprendizaje continuo, metódico y orientado a pruebas controladas
 - Enfoque: entender **cómo y por qué** funcionan las cosas, no solo que funcionen
 
 ---
@@ -71,4 +71,4 @@ Es un **cuaderno técnico vivo**, honesto y sin postureo.
 Si te resulta útil, perfecto.  
 Si no, también.
 
-73.
+73 de EA3JGX
