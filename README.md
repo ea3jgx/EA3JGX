@@ -42,15 +42,14 @@ Si algo falla, se analiza.
 Si algo funciona, se documenta.
 
 ---
-
 ## 📂 Qué encontrarás en este repositorio
 
-Este repositorio actúa como punto de entrada y presentación general.
+- Este repositorio actúa como punto de entrada y presentación general.
 
-La documentación técnica detallada, notas operativas, pruebas reales y evolución
+- La documentación técnica detallada, notas operativas, pruebas reales y evolución
 del proyecto RF se mantienen en un repositorio separado:
 
-➡️ https://github.com/ea3jgx/rf-notes
+- [Repositorio de notas técnicas RF (`rf-notes`)](https://github.com/ea3jgx/rf-notes)
 ---
 
 ## 🛠️ Herramientas habituales
