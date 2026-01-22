@@ -45,12 +45,12 @@ Si algo funciona, se documenta.
 
 ## 📂 Qué encontrarás en este repositorio
 
-- Apuntes técnicos en Markdown
-- Configuraciones comentadas (CPS, hotspots, software)
-- Esquemas mentales y resúmenes operativos
-- Pruebas reales con resultados anotados
-- Material pensado para **volver dentro de un año y entenderlo**
+Este repositorio actúa como punto de entrada y presentación general.
 
+La documentación técnica detallada, notas operativas, pruebas reales y evolución
+del proyecto RF se mantienen en un repositorio separado:
+
+➡️ https://github.com/ea3jgx/rf-notes
 ---
 
 ## 🛠️ Herramientas habituales
